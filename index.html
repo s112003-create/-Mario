@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>超級瑪利歐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>超級瑪利歐</h1>
+    <canvas id="gameCanvas"></canvas>
+    
+    <div id="controls">
+        <p>控制方式：</p>
+        <ul>
+            <li><strong>A 鍵:</strong> 向左移動</li>
+            <li><strong>D 鍵:</strong> 向右移動</li>
+            <li><strong>W 鍵:</strong> 跳躍（支援二段跳）</li>
+        </ul>
+    </div>
+
+    <!-- Overlay for messages (Win / Game Over) -->
+    <div id="overlay" class="hidden">
+        <div id="overlayBox">
+            <div id="overlayMessage">You Win!</div>
+            <button id="restartBtn">重新開始</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
